@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine ❤️</title>
+<style>
+body {
+  margin:0;
+  height:100vh;
+  background: linear-gradient(135deg,#ff4e78,#ff9a9e);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family: 'Segoe UI', sans-serif;
+}
+.card {
+  background:white;
+  padding:20px;
+  border-radius:20px;
+  text-align:center;
+  animation: pop 1s ease;
+  max-width:320px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+img {
+  width:100%;
+  border-radius:15px;
+}
+h1 {
+  color:#ff4e78;
+}
+p {
+  color:#444;
+}
+@keyframes pop {
+  from {transform:scale(0);}
+  to {transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+  <div class="card">
+    <img src="love.jpg">
+    <h1>Happy Valentine’s Day ❤️</h1>
+    <p>Distance can’t stop us.  
+    My heart is always with you.</p>
+    <p><b>Forever yours 💌</b></p>
+  </div>
+</body>
+</html>
